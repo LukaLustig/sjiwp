@@ -39,3 +39,7 @@ h4{
 .html{
     color: darkred;
 }
+h4 a {
+    color: #0a2472;
+    letter-spacing: 1px;
+}
