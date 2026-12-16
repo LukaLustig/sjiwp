@@ -69,3 +69,16 @@ footer {
     font-size: 14px;
     text-align: center;
 }
+
+
+section > p{
+    font-size: 18px;
+}
+#raspored  article > h3{
+    color: #e76f51;
+}
+
+#kontakt a{
+    color: #f4d35e;
+    text-decoration: none;
+}
