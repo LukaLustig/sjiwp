@@ -36,36 +36,36 @@ nav a { /* POPRAVAK: nije bila potrebna strelica */
     text-decoration: none;
 }
 
-#obavijest {
+#obavijest { /* POPRAVAK: . umjesto #*/
     background-color: #ffe8a3;
     border: 2px solid #e9b949;
     text-align: center;
     font-weight: bold;
 }
 
-h2 h3 {
+h2,h3 { /* POPRAVAK: fali zarez izmedju h2 i h3 */
     font-family: Georgia, serif;
     color: #1d3557;
 }
 
-.termn {
+.termin { /* POPRAVAK: Pogrešno napisana riječ (termn) */
     color: #6c757d;
     font-style: italic;
 }
 
 .rasprodano {
-    color: #adb5bd
+    color: #adb5bd; /* POPRAVAK: Fali ; na kraju reda */
     text-decoration: line-through;
 }
 
-a[target="blank"] {
+a[target="_blank"] { /* POPRAVAK: nedostaje doljnja crta kod target _Blank */
     color: #e76f51;
     font-weight: bold;
 }
 
 footer {
     background-color: #1d3557;
-    colour: white;
+    color: white; /* POPRAVAK: color pogrešno napisano */
     font-size: 14px;
     text-align: center;
 }
